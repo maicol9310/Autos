@@ -1,0 +1,15 @@
+C:\Users\DELL\source\repos\Autos\Autos.Application\bin\Debug\net8.0\Autos.Application.deps.json
+C:\Users\DELL\source\repos\Autos\Autos.Application\bin\Debug\net8.0\Autos.Application.dll
+C:\Users\DELL\source\repos\Autos\Autos.Application\bin\Debug\net8.0\Autos.Application.pdb
+C:\Users\DELL\source\repos\Autos\Autos.Application\bin\Debug\net8.0\Autos.Domain.dll
+C:\Users\DELL\source\repos\Autos\Autos.Application\bin\Debug\net8.0\Autos.Domain.pdb
+C:\Users\DELL\source\repos\Autos\Autos.Application\obj\Debug\net8.0\Autos.Application.csproj.AssemblyReference.cache
+C:\Users\DELL\source\repos\Autos\Autos.Application\obj\Debug\net8.0\Autos.Application.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\DELL\source\repos\Autos\Autos.Application\obj\Debug\net8.0\Autos.Application.AssemblyInfoInputs.cache
+C:\Users\DELL\source\repos\Autos\Autos.Application\obj\Debug\net8.0\Autos.Application.AssemblyInfo.cs
+C:\Users\DELL\source\repos\Autos\Autos.Application\obj\Debug\net8.0\Autos.Application.csproj.CoreCompileInputs.cache
+C:\Users\DELL\source\repos\Autos\Autos.Application\obj\Debug\net8.0\Autos.Ap.364C3C41.Up2Date
+C:\Users\DELL\source\repos\Autos\Autos.Application\obj\Debug\net8.0\Autos.Application.dll
+C:\Users\DELL\source\repos\Autos\Autos.Application\obj\Debug\net8.0\refint\Autos.Application.dll
+C:\Users\DELL\source\repos\Autos\Autos.Application\obj\Debug\net8.0\Autos.Application.pdb
+C:\Users\DELL\source\repos\Autos\Autos.Application\obj\Debug\net8.0\ref\Autos.Application.dll

@@ -1,0 +1,11 @@
+C:\Users\DELL\source\repos\Autos\Autos.Domain\bin\Debug\net8.0\Autos.Domain.deps.json
+C:\Users\DELL\source\repos\Autos\Autos.Domain\bin\Debug\net8.0\Autos.Domain.dll
+C:\Users\DELL\source\repos\Autos\Autos.Domain\bin\Debug\net8.0\Autos.Domain.pdb
+C:\Users\DELL\source\repos\Autos\Autos.Domain\obj\Debug\net8.0\Autos.Domain.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\DELL\source\repos\Autos\Autos.Domain\obj\Debug\net8.0\Autos.Domain.AssemblyInfoInputs.cache
+C:\Users\DELL\source\repos\Autos\Autos.Domain\obj\Debug\net8.0\Autos.Domain.AssemblyInfo.cs
+C:\Users\DELL\source\repos\Autos\Autos.Domain\obj\Debug\net8.0\Autos.Domain.csproj.CoreCompileInputs.cache
+C:\Users\DELL\source\repos\Autos\Autos.Domain\obj\Debug\net8.0\Autos.Domain.dll
+C:\Users\DELL\source\repos\Autos\Autos.Domain\obj\Debug\net8.0\refint\Autos.Domain.dll
+C:\Users\DELL\source\repos\Autos\Autos.Domain\obj\Debug\net8.0\Autos.Domain.pdb
+C:\Users\DELL\source\repos\Autos\Autos.Domain\obj\Debug\net8.0\ref\Autos.Domain.dll

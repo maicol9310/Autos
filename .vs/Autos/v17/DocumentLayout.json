@@ -1,0 +1,105 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\DELL\\source\\repos\\Autos\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{1337D4A1-5598-4E86-8C5D-D1F6E7AFD3D9}|Autos.API\\Autos.API.csproj|c:\\users\\dell\\source\\repos\\autos\\autos.api\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{1337D4A1-5598-4E86-8C5D-D1F6E7AFD3D9}|Autos.API\\Autos.API.csproj|solutionrelative:autos.api\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1337D4A1-5598-4E86-8C5D-D1F6E7AFD3D9}|Autos.API\\Autos.API.csproj|c:\\users\\dell\\source\\repos\\autos\\autos.api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1337D4A1-5598-4E86-8C5D-D1F6E7AFD3D9}|Autos.API\\Autos.API.csproj|solutionrelative:autos.api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2C70CAE9-FF87-4915-B7FE-B4F4A3853B80}|Autos.Infrastructure\\Autos.Infrastructure.csproj|c:\\users\\dell\\source\\repos\\autos\\autos.infrastructure\\dependencyinjection.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2C70CAE9-FF87-4915-B7FE-B4F4A3853B80}|Autos.Infrastructure\\Autos.Infrastructure.csproj|solutionrelative:autos.infrastructure\\dependencyinjection.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2C70CAE9-FF87-4915-B7FE-B4F4A3853B80}|Autos.Infrastructure\\Autos.Infrastructure.csproj|c:\\users\\dell\\source\\repos\\autos\\autos.infrastructure\\designtimedbcontextfactory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2C70CAE9-FF87-4915-B7FE-B4F4A3853B80}|Autos.Infrastructure\\Autos.Infrastructure.csproj|solutionrelative:autos.infrastructure\\designtimedbcontextfactory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1337D4A1-5598-4E86-8C5D-D1F6E7AFD3D9}|Autos.API\\Autos.API.csproj|c:\\users\\dell\\source\\repos\\autos\\autos.api\\controllers\\carscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1337D4A1-5598-4E86-8C5D-D1F6E7AFD3D9}|Autos.API\\Autos.API.csproj|solutionrelative:autos.api\\controllers\\carscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "DesignTimeDbContextFactory.cs",
+              "DocumentMoniker": "C:\\Users\\DELL\\source\\repos\\Autos\\Autos.Infrastructure\\DesignTimeDbContextFactory.cs",
+              "RelativeDocumentMoniker": "Autos.Infrastructure\\DesignTimeDbContextFactory.cs",
+              "ToolTip": "C:\\Users\\DELL\\source\\repos\\Autos\\Autos.Infrastructure\\DesignTimeDbContextFactory.cs",
+              "RelativeToolTip": "Autos.Infrastructure\\DesignTimeDbContextFactory.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAACqAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-27T19:47:47.691Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "DependencyInjection.cs",
+              "DocumentMoniker": "C:\\Users\\DELL\\source\\repos\\Autos\\Autos.Infrastructure\\DependencyInjection.cs",
+              "RelativeDocumentMoniker": "Autos.Infrastructure\\DependencyInjection.cs",
+              "ToolTip": "C:\\Users\\DELL\\source\\repos\\Autos\\Autos.Infrastructure\\DependencyInjection.cs",
+              "RelativeToolTip": "Autos.Infrastructure\\DependencyInjection.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAACgAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-27T19:47:40.324Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\DELL\\source\\repos\\Autos\\Autos.API\\appsettings.json",
+              "RelativeDocumentMoniker": "Autos.API\\appsettings.json",
+              "ToolTip": "C:\\Users\\DELL\\source\\repos\\Autos\\Autos.API\\appsettings.json",
+              "RelativeToolTip": "Autos.API\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAACpAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-08-27T19:42:26.607Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\DELL\\source\\repos\\Autos\\Autos.API\\Program.cs",
+              "RelativeDocumentMoniker": "Autos.API\\Program.cs",
+              "ToolTip": "C:\\Users\\DELL\\source\\repos\\Autos\\Autos.API\\Program.cs",
+              "RelativeToolTip": "Autos.API\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-27T19:41:16.069Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "CarsController.cs",
+              "DocumentMoniker": "C:\\Users\\DELL\\source\\repos\\Autos\\Autos.API\\Controllers\\CarsController.cs",
+              "RelativeDocumentMoniker": "Autos.API\\Controllers\\CarsController.cs",
+              "ToolTip": "C:\\Users\\DELL\\source\\repos\\Autos\\Autos.API\\Controllers\\CarsController.cs",
+              "RelativeToolTip": "Autos.API\\Controllers\\CarsController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAATAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-27T19:39:48.676Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
